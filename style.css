@@ -1,0 +1,27 @@
+.container {
+  display: flex;          /* Use flexbox */
+  justify-content: center; /* Center horizontally */
+  margin-top: 50px;        /* Add space at the top */
+}
+#color-box{
+    width: 200px;
+    height: 200px;
+    background-color: #173a18 ;
+     border: 3px solid black;
+  border-radius: 8px;
+}
+#change-color-btn {
+  padding: 12px 24px;              /* Add space inside button */
+  background-color: #173a18;       
+  color: black;                    
+  border: none;                    /* Remove default border */
+  border-radius: 8px;              /* Rounded corners */
+  cursor: pointer;                 /* Pointer cursor on hover */
+  font-size: 25px;                 
+  font-weight: bold;               
+  transition: background 0.3s;     
+}
+
+#change-color-btn:hover {
+  background-color: #45a049;       
+}
